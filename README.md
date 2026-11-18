@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/img/logo-mark.png" alt="Bioinformatics Studio" width="120"></p>
 
-A suite of commonly used bioinformatics analysis tools (18 modules), implemented as a pure front-end application with **zero external dependencies and full offline capability**. All computation is performed within the browser, and all data are processed locally.
+A suite of commonly used bioinformatics analysis tools (18 modules), implemented as a pure front-end application with **zero external dependencies and full offline capability**. All computation is performed within the browser, and all data are processed locally. Bioinformatics Studio (https://bioinformaticsstudio.de5.net/) 2027.05.22
 
 ## Usage
 
